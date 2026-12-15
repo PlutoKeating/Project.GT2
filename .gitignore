@@ -8,6 +8,10 @@ local/
 *.p12
 *.log
 
+# Python 缓存
+__pycache__/
+*.pyc
+
 # Ralph / 运行日志
 ralph-history.json
 ralph-loop.state.json
