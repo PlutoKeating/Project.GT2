@@ -1,0 +1,23 @@
+# 本地私有资料：未脱敏设备数据、账号凭据、密钥、固件 dump
+local/
+.private/
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.log
+
+# Ralph / 运行日志
+ralph-history.json
+ralph-loop.state.json
+ralph-context.md
+ralph-questions.json
+ralph-task-runs.json
+logs/
+
+# 固件与二进制 dump（只记录来源与校验和，不入库）
+*.bin
+*.img
+*.dump
+*.hex
