@@ -22,10 +22,13 @@
 | `data/` | 结构化资料：规格表、版本/校验和、资源索引、脱敏样本 | 长期，只放脱敏数据 |
 | `reports/` | 阶段性调研报告与验证结论 | 长期 |
 | `scripts/` | 可复用的脚本与工具 | 长期 |
+| `tests/` | 脚本的 unittest 测试（标准库） | 长期 |
 
 ## 文档地图
 
 - Handbook 入口：`docs/README.md`
+- 硬件章节与拆机指南：`docs/01-hardware/`
+- 实机确认记录：`data/device-verification.md`
 - 决策记录：`docs/decisions/`（需要时新建）
 - 调研报告：`reports/`
 - 长任务状态：`.ralph/PROGRESS.md`、`.ralph/HANDOFF.md`
@@ -38,6 +41,7 @@
 
 - 改文档：通读一遍，检查目录与链接存在。
 - 改脚本：`bash -n <script>` 或 `python3 -m py_compile <script>`，再跑一次入口 `--help` 或最小示例。
+- 改测试/脚本逻辑：`python3 -m unittest discover -s tests -v`。
 - 合并前全量：上述全部执行一遍，并确认 `git status --short` 只剩预期改动。
 
 ## 本地硬约束

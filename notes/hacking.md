@@ -6,6 +6,9 @@
 
 ## 0. 结论摘要
 
+> **机主实机确认（2026-12-15 晚更新）**：型号 LTN-B19、外观/配件确认；MAC 末 3 位十六进制 `70C` 证实 “GT2-70C” 为蓝牙名后缀；系统无 NFC 入口（推测无 NFC）；手机端 App 已卸载，依赖华为运动健康/Gadgetbridge 的步骤暂缓；机主已授权在非主力设备上拆机与二次开发（非商用/非售卖纯研究，接受数据丢失风险）。详见 `data/device-verification.md`。
+
+
 - **LTN-B19 是 Watch GT 2 46mm**，1.39 英寸 454×454 圆屏，4 GB 存储，32 MB RAM；42mm DAN-B19 为 390×390、16 MB RAM，两者不可互刷表盘或固件。[S5][S59]
 - **硬件是双芯片**：TechInsights 的 GT 2（DAN-B19）与 GT 2 Pro（VID-B19）拆解都标出 STMicroelectronics **STM32L4R9**（应用处理/MCU）和 HiSilicon **Hi1132（Kirin A1）**（蓝牙 5.1 SoC）。Kirin A1 不能当作主应用处理器来寻找 boot ROM 或 TEE 漏洞。[S1][S2][S3][S4]
 - **LTN-B19 没有公开可复现的 root、越狱、bootloader 解锁、自定义固件或救砖工具。** 公开社区实际做成的主要是：`.hwt` 表盘制作/替换、Gadgetbridge 替代客户端、LPv2 协议研究，以及官方受限的 Lite Wearable JS 应用（HAP）路线。[S6][S10][S20][S36][S53]
